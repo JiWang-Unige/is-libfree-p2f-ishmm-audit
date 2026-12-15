@@ -1,0 +1,11 @@
+2026-12-14_01:20:22 trained U1
+2026-12-14_01:28:00 trained U1mix
+2026-12-14_02:35:34 trained U0b
+2026-12-14_02:43:23 trained U0a
+2026-12-14_03:51:41 trained U0bhl
+2026-12-14_03:56:50 trained U1anc4
+2026-12-14_05:07:03 trained U1anc2
+2026-12-14_05:10:23 trained U0bnte
+2026-12-14_14:05:28 decoded
+applied {'base': 'U1', 'trim': 6, 'minlen': 0, 'selected_on': 'S-elem all folds', 'acc2_in_sample': 0.152332361516035} to 6 genomes
+2026-12-14_14:12:02 SINGLE ALLDONE seed 2

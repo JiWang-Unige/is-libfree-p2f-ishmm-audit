@@ -1,0 +1,7 @@
+{
+ "base": "U1",
+ "trim": 6,
+ "minlen": 0,
+ "selected_on": "S-elem all folds",
+ "acc2_in_sample": 0.1457725947521866
+}

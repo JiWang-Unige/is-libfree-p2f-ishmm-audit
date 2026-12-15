@@ -1,0 +1,2 @@
+p2a_oracle	union	gain_pp	ci_lo	ci_hi	gain_ub95_pp_conservative	oracle_failures	oracle_failure_clusters	rescued_events	rescued_clusters	rescue_rate_cluster_ub95	hard_oracle	hard_union	hard_gain_pp	hard_ci_lo	hard_ci_hi	hard_rescued_events	note
+0.9111	0.9184	0.7289	0.3160	1.3655	6.1953	122	47	10	9	0.3104	0.6139	0.6337	1.9802	0.0000	5.3576	2	candidate-source potential only: U2 best-overlap segment as one extra candidate pair

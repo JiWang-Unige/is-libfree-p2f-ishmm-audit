@@ -1,0 +1,5 @@
+events 1372 median body cov 12.0
+f=0.0: acc2 0.079  acc10 0.485  med dL -7.0 dR 7.0
+f=0.25: acc2 0.224  acc10 0.783  med dL -3.0 dR 3.0
+f=0.5: acc2 0.474  acc10 0.832  med dL -1.0 dR 1.0
+f=0.75: acc2 0.622  acc10 0.824  med dL 0.0 dR 0.0

@@ -1,0 +1,134 @@
+{
+ "levels": {
+  "U0a": {
+   "neg_occupancy_each": [
+    0.011759333333333333,
+    0.009206666666666667
+   ],
+   "syn_bpF1": 0.01608320479821977,
+   "syn_bp_prec": 0.026262437229032157,
+   "syn_bp_rec": 0.011590691655940918,
+   "syn_occ_ratio": 0.4413410512839926,
+   "syn_acc10": 0.0,
+   "neg_occupancy": 0.011759333333333333,
+   "selem_ratio": 0.4273,
+   "selem_event_bp_recall": 0.0096,
+   "selem_prec_proxy": 0.055,
+   "selem_acc10": 0.0,
+   "selem_acc10_U2oof": null,
+   "non_degenerate": false,
+   "element_level": false,
+   "boundary_level": false
+  },
+  "U0b": {
+   "neg_occupancy_each": [
+    0.0,
+    0.015100666666666667
+   ],
+   "syn_bpF1": 0.6120989101136763,
+   "syn_bp_prec": 0.4640870625282111,
+   "syn_bp_rec": 0.8987328703480649,
+   "syn_occ_ratio": 1.9365609234009458,
+   "syn_acc10": 0.8854961832061069,
+   "neg_occupancy": 0.015100666666666667,
+   "selem_ratio": 2.0579,
+   "selem_event_bp_recall": 1.0,
+   "selem_prec_proxy": 0.2161,
+   "selem_acc10": 0.4548,
+   "selem_acc10_U2oof": null,
+   "non_degenerate": false,
+   "element_level": false,
+   "boundary_level": false
+  },
+  "U1": {
+   "neg_occupancy_each": [
+    0.000866,
+    0.01511
+   ],
+   "syn_bpF1": 0.6475871872715776,
+   "syn_bp_prec": 0.4802381071149465,
+   "syn_bp_rec": 0.993949989331608,
+   "syn_occ_ratio": 2.0697024551067185,
+   "syn_acc10": 0.8625954198473282,
+   "neg_occupancy": 0.01511,
+   "selem_ratio": 2.3132,
+   "selem_event_bp_recall": 1.0,
+   "selem_prec_proxy": 0.2939,
+   "selem_acc10": 0.4555,
+   "selem_acc10_U2oof": null,
+   "non_degenerate": false,
+   "element_level": false,
+   "boundary_level": false
+  },
+  "U2final": {
+   "neg_occupancy_each": [
+    0.000858,
+    0.014797333333333332
+   ],
+   "syn_bpF1": 0.6480112628441393,
+   "syn_bp_prec": 0.4823838938458019,
+   "syn_bp_rec": 0.9868469051339055,
+   "syn_occ_ratio": 2.045770842940622,
+   "syn_acc10": 0.916030534351145,
+   "neg_occupancy": 0.014797333333333332,
+   "selem_ratio": 2.2705,
+   "selem_event_bp_recall": 0.9974,
+   "selem_prec_proxy": 0.2952,
+   "selem_acc10": 0.734,
+   "selem_acc10_U2oof": 0.656,
+   "non_degenerate": false,
+   "element_level": false,
+   "boundary_level": true
+  },
+  "U0bnte": {
+   "neg_occupancy_each": [
+    0.0,
+    0.015104
+   ],
+   "syn_bpF1": 0.6120816946435351,
+   "syn_bp_prec": 0.46406727013608273,
+   "syn_bp_rec": 0.8987328703480649,
+   "syn_occ_ratio": 1.9366435174032446,
+   "syn_acc10": 0.8931297709923665,
+   "neg_occupancy": 0.015104,
+   "selem_ratio": 2.0578,
+   "selem_event_bp_recall": 1.0,
+   "selem_prec_proxy": 0.2162,
+   "selem_acc10": 0.4657,
+   "selem_acc10_U2oof": null,
+   "non_degenerate": false,
+   "element_level": false,
+   "boundary_level": false
+  }
+ },
+ "trivial": {
+  "AnchorOnly": {
+   "neg_occupancy_each": [
+    0.000866,
+    0.00047
+   ],
+   "syn_bpF1": 0.9042794135177018,
+   "syn_bp_prec": 0.9515081947273999,
+   "syn_bp_rec": 0.8615173894789007,
+   "syn_occ_ratio": 0.9054229845342731,
+   "syn_acc10": 0.0,
+   "neg_occupancy": 0.000866
+  },
+  "CopyOnly": {
+   "neg_occupancy_each": [
+    0.0,
+    0.01497
+   ],
+   "syn_bpF1": 0.6128213973112564,
+   "syn_bp_prec": 0.46491821489863205,
+   "syn_bp_rec": 0.8987328703480649,
+   "syn_occ_ratio": 1.9330988581379183,
+   "syn_acc10": 0.916030534351145,
+   "neg_occupancy": 0.01497
+  }
+ },
+ "lowest_level_all_three": null,
+ "lowest_level_element": null,
+ "mechanism_status": "PENDING_SEED2_CONFIRMATION",
+ "wording": "operational recoverability under the specified model, evidence and training budget"
+}

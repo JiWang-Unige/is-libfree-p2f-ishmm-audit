@@ -1,0 +1,12 @@
+method	acc2_1to1	acc10_1to1	events_fragmented	segments_merging
+U0a	0.0000	0.0000	380	3
+U0b	0.0634	0.4548	40	3
+U1	0.0525	0.4555	37	4
+U1mix	0.0612	0.3921	13	4
+U0bhl	0.0627	0.4555	41	3
+U1anc2	0.0547	0.4621	42	4
+U1anc4	0.0488	0.4512	37	4
+U0bnte	0.0656	0.4657	41	3
+AnchorOnly	0.0000	0.0000	60	4
+CopyOnly	0.0787	0.4854	37	3
+U2final	0.1458	0.7340	33	4

@@ -1,0 +1,26 @@
+{
+ "setting": "S-elem",
+ "verdict_headtohead": "INCONCLUSIVE",
+ "primary": {
+  "diff_pp": -69.82507288629738,
+  "ci_lo": -75.5468227416664,
+  "ci_hi": -60.19455956211844,
+  "p_boot": 0.0,
+  "n": 1372
+ },
+ "hard_pooled": {
+  "diff_pp": -6.9306930693069315,
+  "ci_lo": -18.605636578636183,
+  "ci_hi": 0.0,
+  "p_boot": 0.0864,
+  "n": 101
+ },
+ "half_width": 7.676131589773981,
+ "complementarity_application_gain": 0.0,
+ "u2_final": {
+  "base": "U1",
+  "trim": "6",
+  "minlen": "0"
+ },
+ "rule": "GO > GO-specific > STOP-performance > CONTINUE > INCONCLUSIVE; STOP-mechanism is decided in f07 (\u00a76.1)"
+}
